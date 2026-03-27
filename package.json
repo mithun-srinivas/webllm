@@ -1,0 +1,9 @@
+{
+  "name": "webgpu-llm-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Run a lightweight LLM in the browser using WebGPU acceleration",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
